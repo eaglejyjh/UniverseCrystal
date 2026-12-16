@@ -288,3 +288,17 @@ Meanwhile, PhilPeople continued to record visits from multiple countries to the 
 Focus: Strengthening the research foundation and manuscript architecture, while allowing public dissemination to progress at a slower pace.
 
 ---
+
+### Dec. 16, 2026
+
+#### Project Log 024 · Academic Correspondence with Professor Eric Scerri
+
+On 8 October 2026, received an email from Professor Eric Scerri of the University of California, Los Angeles (UCLA), an internationally recognized scholar in the philosophy of chemistry, historian of science, and founding editor of the academic journal Foundations of Chemistry. His work has made significant contributions to the foundations of chemistry, the periodic table, and the relationship between chemistry and quantum mechanics.
+
+In his correspondence, Professor Scerri expressed appreciation for the citation of his work in a recent Universe Crystal manuscript and indicated his interest in reading the research. He also shared several of his own publications, including an article accepted for publication in Substantia. This initiated a direct academic exchange between the project and an established scholar from a related field.
+
+The first paper reviewed was The Underlying Nature of Chemical Bonding: Does Potential or Kinetic Energy Predominate in the Covalent Bond?, which offered relevant perspectives for the project's broader philosophical exploration of physical organization and the foundations of existence.
+
+Significance: This correspondence marks a meaningful milestone in the academic dissemination of Universe Crystal. Beyond growing online visibility and paper downloads, the research has begun to attract attention from established scholars in related academic disciplines, creating an opportunity for intellectual exchange across disciplinary boundaries.
+
+---
