@@ -29,4 +29,6 @@ Research documents and academic papers from the Universe Crystal Project.
 | Closure and Reading: A Natural-Philosophical Interpretation of Quantum Phenomena | Preprint | 2026.09 | [Philpapers](https://philpapers.org/rec/JIACAR)
 | From Quantized Cloud Propagation to Sea Propagation: Continuity, Transformation, and the Criterion of New Organization | Preprint | 2026.10 | [Philpapers](https://philpapers.org/rec/JIAFQC) |
 | The Emergence of the Simplest Entity Organization: Relational Propagation, Differentiation, and Self-Closure | Preprint | 2026.12 | [Philpapers](https://philpapers.org/rec/JIATEO-10) |
+
+
 ---
