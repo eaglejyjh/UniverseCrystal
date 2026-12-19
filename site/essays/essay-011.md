@@ -9,6 +9,8 @@ title: Universe Crystal
 ## Why Does a Particle Behave Like a Wave? A Process Philosophy Perspective
 *Continuous Relational Closure and the Emergence of Matter Waves*
 
+![](images/essay-011.png)
+
 ### Introduction: The Puzzle Behind Wave--Particle Duality
 
 An electron can behave like a particle in one experiment and exhibit
@@ -454,3 +456,12 @@ wave--particle duality.
 It is whether the nature of existence itself is better understood
 through the continuity of organization than through the persistence of
 static objects.
+
+
+
+
+**Read and comment on Medium:**
+
+[ Why Does a Particle Behave Like a Wave? A Process Philosophy Perspective](https://medium.com/@jerry.jiangheng/universe-crystal-essay-011-why-does-a-particle-behave-like-a-wave-a-process-philosophy-bcc6448fee08?sharedUserId=jerry.jiangheng)
+
+[← Essay 010](essay-010.md) | [Universe Crystal Essays](index.md)
