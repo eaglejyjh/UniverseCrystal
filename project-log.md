@@ -307,7 +307,7 @@ Significance: This correspondence marks a meaningful milestone in the academic d
 
 Universe Crystal's research papers continue to receive downloads on PhilPapers. The earliest paper has now accumulated 48 downloads, marking a meaningful stage in the project's initial academic dissemination.
 
-Of particular interest, the latest paper, Organization, Closure, and the Emergence of Existence, uploaded on 11 December 2026, has already received 11 downloads within just a few days. This indicates that the newly revised research is beginning to reach readers shortly after its release.
+Of particular interest, the latest paper, "The Emergence of the Simplest Entity Organization: Relational Propagation, Differentiation, and Self-Closure", uploaded on 11 December 2026, has already received 11 downloads within just a few days. This indicates that the newly revised research is beginning to reach readers shortly after its release.
 
 All six research papers currently listed on PhilPapers have received downloads, bringing their combined total to 169.
 
