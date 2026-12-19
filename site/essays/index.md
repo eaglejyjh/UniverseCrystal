@@ -28,8 +28,6 @@ The **Universe Crystal Essays** explore how the Universe Crystal Framework can b
 
 ### Essay 010 — [How Electron Re-Propagation Forms the Atom?](essay-010.md)
 
-
-
 ### Essay 011 — [Why Does a Particle Behave Like a Wave? A Process Philosophy Perspective](essay-011.md)
 
 ---
