@@ -35,9 +35,11 @@ The **Universe Crystal Research Report** presents the project's current philosop
 Based on the current Canonical Baseline, the report systematically introduces the project's core concepts, philosophical foundations, organizational ontology, and conceptual framework.
 
 ---
-### [Universe Crystal Discovery Series](series.md)
+### [Universe Crystal Discovery Series 宇宙晶体探索系列](series.md)
 
 Follow the official Universe Crystal Discovery Series, which documents the project's discovery journey and gradually introduces its ideas, conceptual framework, and research philosophy.
+
+关注官方推出的宇宙晶体探索系列，了解项目的探索历程，逐步认识其核心思想、概念框架与研究哲学。
 
 ---
 ### [Universe Crystal Essays](site/essays/index.md)
