@@ -602,4 +602,4 @@ title: Universe Crystal
 
 ---
 
-[← 随笔 006](essay-006-cn.md) | [宇宙晶体随笔](index.md)
+[← 随笔 006](essay-006-cn.md) | [宇宙晶体随笔](index.md) | [随笔 008 →](essay-008-cn.md)
