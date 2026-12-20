@@ -39,6 +39,8 @@ Based on the current Canonical Baseline, the report systematically introduces th
 
 Follow the official Universe Crystal Discovery Series, which documents the project's discovery journey and gradually introduces its ideas, conceptual framework, and research philosophy.
 
+关注官方推出的宇宙晶体探索系列，了解项目的探索历程，逐步认识其核心思想、概念框架与研究哲学。
+
 ---
 ### [Universe Crystal Essays](site/essays/index.md)
 
