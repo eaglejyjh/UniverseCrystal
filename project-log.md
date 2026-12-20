@@ -10,8 +10,6 @@ A chronological record of major activities, discoveries, and milestones in the d
 
 ### 27 June 2026
 
-### 27 June 2026
-
 #### Project Log B.C.001 · Original Intuition ｜ 最初的直觉
 
 Published the science-philosophy essay **"The Universe Is a Timeless Crystal"** on Zhihu.
