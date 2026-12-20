@@ -31,3 +31,36 @@ The **Universe Crystal Essays** explore how the Universe Crystal Framework can b
 ### Essay 011 — [Why Does a Particle Behave Like a Wave? A Process Philosophy Perspective](essay-011.md)
 
 ---
+
+# 宇宙晶体随笔
+
+**宇宙晶体随笔**探索如何将宇宙晶体理论框架应用于基础性的科学与哲学问题，并通过具体问题的研究检验和拓展这一框架的解释能力。
+
+---
+
+### 随笔 000 — [序篇](essay-000-cn.md)
+
+### 随笔 001 — [为什么纹理是宇宙晶体中最优雅的思想？](essay-001-cn.md)
+
+### 随笔 002 — [色荷存在于宇宙晶体的什么位置？](essay-002-cn.md)
+
+### 随笔 003 — [色荷：第二层级编织中的一种关系相位](essay-003-cn.md)
+
+### 随笔 004 — [宇宙晶体如何组织电荷？](essay-004-cn.md)
+
+### 随笔 005 — [空间如何在宇宙晶体中涌现？](essay-005-cn.md)
+
+### 随笔 006 — [宇宙晶体中的质量是什么？](essay-006-cn.md)
+
+### 随笔 007 — [宇宙晶体中的自旋与量子叠加是什么？](essay-007-cn.md)
+
+### 随笔 008 — [从相位同步到量子纠缠](essay-008-cn.md)
+
+### 随笔 009 — [相互嵌合纹理中的剩余闭合如何形成原子核？](essay-009-cn.md)
+
+### 随笔 010 — [电子的再传播如何形成原子？](essay-010-cn.md)
+
+### 随笔 011 — [为什么粒子表现得像波？——过程哲学的视角](essay-011-cn.md)
+
+---
+
