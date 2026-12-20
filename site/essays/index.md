@@ -30,6 +30,8 @@ The **Universe Crystal Essays** explore how the Universe Crystal Framework can b
 
 ### Essay 011 — [Why Does a Particle Behave Like a Wave? A Process Philosophy Perspective](essay-011.md)
 
+### Essay 012 — [Another Perspective on the Diversity of Matter: How Electrons Propagate and Organize](essay-012.md)
+
 ---
 
 # 宇宙晶体随笔
@@ -61,6 +63,8 @@ The **Universe Crystal Essays** explore how the Universe Crystal Framework can b
 ### 随笔 010 — [电子的再传播如何形成原子？](essay-010-cn.md)
 
 ### 随笔 011 — [为什么粒子表现得像波？——过程哲学的视角](essay-011-cn.md)
+
+### 随笔 012 — [物质多样性的另一种解释：电子如何传播与组织](essay-012-cn.md)
 
 ---
 
