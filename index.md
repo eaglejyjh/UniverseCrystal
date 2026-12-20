@@ -34,7 +34,7 @@ Explore the open and iterative research methodology of the Universe Crystal Proj
 Inspired by open source project development, Universe Crystal adopts an open, transparent, and continuously evolving research process that emphasizes iterative refinement, public communication, and long-term conceptual development.
 
 ---
-### [Universe Crystal Research Report](site/research/index.md)
+### [Universe Crystal Research Report ](site/research/index.md)
 
 The **Universe Crystal Research Report** presents the project's current philosophical framework for understanding the organizational structure of the evolving universe as an integrated whole.
 
@@ -48,7 +48,7 @@ Follow the official Universe Crystal Discovery Series, which documents the proje
 关注官方推出的宇宙晶体探索系列，了解项目的探索历程，逐步认识其核心思想、概念框架与研究哲学。
 
 ---
-### [Universe Crystal Essays](site/essays/index.md)
+### [Universe Crystal Essays 宇宙晶体随笔系列](site/essays/index.md)
 
 Explore the Universe Crystal Essays, which apply the established framework to fundamental scientific and philosophical questions.
 The Essays test and extend the explanatory power of the Universe Crystal Framework through applications to fundamental scientific and philosophical questions.
