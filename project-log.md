@@ -19,8 +19,6 @@ Presented the initial Grand View together with the earliest forms of the project
 
 ---
 
-**中文版本**
-
 在知乎发布了科学哲学随笔《宇宙是一颗永恒的晶体》（The Universe Is a Timeless Crystal）。
 
 文章提出了项目最初的宏观构想，以及一批基础概念与研究原则的早期形态，包括整体性、历史不可删除性和框架导向的研究视角。文章也提出了一个问题：这样一颗宇宙晶体，究竟应当如何编织？
@@ -36,8 +34,6 @@ With the foundation established, the project was ready to move beyond internal r
 
 ---
 
-**中文版本**
-
 完成了宇宙晶体项目的基础研究工作，包括规范基线（Canonical Baseline）、研究报告以及核心科学哲学框架。
 
 随着基础研究阶段的完成，项目具备了从内部研究走向公开传播的条件。
@@ -50,8 +46,6 @@ With the foundation established, the project was ready to move beyond internal r
 The original plan was to publish Universe Crystal on Reddit. After discovering that a newly created Reddit account could not post immediately, I shifted to Medium instead. That unexpected decision led to the publication of the first article, "Why I Started Universe Crystal Project," which became the project's first public introduction.
 
 ---
-
-**中文版本**
 
 最初计划在 Reddit 上发布宇宙晶体项目的介绍。后来发现，新注册的 Reddit 账号无法立即发帖，于是转而选择 Medium。这个意料之外的决定促成了第一篇文章《我为何启动宇宙晶体项目》（Why I Started Universe Crystal Project）的发布，也使其成为项目首次面向公众的介绍。
 
@@ -67,8 +61,6 @@ The project adopted GitHub Pages with Markdown as its publishing platform, provi
 During evenings and over the weekend, the initial website structure, navigation, publications, and core content pages were completed, laying the foundation for the project's public presence.
 
 ---
-
-**中文版本**
 
 宇宙晶体项目官方网站启动建设。
 
@@ -89,8 +81,6 @@ https://eaglejyjh.github.io/UniverseCrystal/
 
 ---
 
-**中文版本**
-
 宇宙晶体官方网站的首个公开版本正式部署到 GitHub Pages。
 
 网站地址：
@@ -105,8 +95,6 @@ https://eaglejyjh.github.io/UniverseCrystal/
 The official website frequently appeared as the first Google search result for the query **"Universe Crystal"**, indicating significant progress in search visibility following the website launch and content publication.
 
 ---
-
-**中文版本**
 
 在 Google 搜索中，官方网站频繁出现在“Universe Crystal”这一搜索词的首位。这表明，随着网站上线及内容发布，项目的搜索可见度取得了显著进展。
 
@@ -125,8 +113,6 @@ This marked the establishment of the project's long-term public identity on the 
 
 ---
 
-**中文版本**
-
 项目从最初的 GitHub Pages 地址迁移至正式域名：
 
 https://universecrystal.org
@@ -144,8 +130,6 @@ Google Analytics 4 was integrated into the official website, enabling long-term 
 
 ---
 
-**中文版本**
-
 官方网站集成了 Google Analytics 4，以便长期分析网站访客、流量来源和用户参与情况。
 
 ---
@@ -156,8 +140,6 @@ Google Analytics 4 was integrated into the official website, enabling long-term 
 The official website was successfully linked with Google Search Console, allowing search performance and indexing to be monitored from a unified platform.
 
 ---
-
-**中文版本**
 
 官方网站成功接入 Google Search Console，使网站能够通过统一平台监测搜索表现和页面收录情况。
 
@@ -171,8 +153,6 @@ The official website was not yet returned by Google Search for the query **"Univ
 Search indexing and domain transition remained in progress.
 
 ---
-
-**中文版本**
 
 域名迁移后，通过“Universe Crystal”这一搜索词，Google 搜索尚未显示官方网站。
 
@@ -192,8 +172,6 @@ The significant gap raised questions about how users were finding the repository
 
 ---
 
-**中文版本**
-
 在查看 GitHub 仓库统计数据时，发现了一个出乎意料的数据模式：
 
 - 独立克隆者（Unique Cloners）：**208**
@@ -210,8 +188,6 @@ The official website (**universecrystal.org**) reached the top position in Googl
 
 ---
 
-**中文版本**
-
 在部分设备上，官方网站（**universecrystal.org**）已在 Google 搜索关键词“Universe Crystal”时达到首位，成为项目线上传播历程中的一个重要节点。目前，不同设备和地区的搜索排名仍在逐步稳定。
 
 ---
@@ -222,8 +198,6 @@ The official website (**universecrystal.org**) reached the top position in Googl
 By the end of July, the website had attracted 39 active users during its first two weeks online. The largest audience came from the United States (18), followed by Malaysia (8) and Poland (4), indicating the project's initial international visibility.
 
 ---
-
-**中文版本**
 
 截至7月底，官方网站在上线后的前两周吸引了39名活跃用户。访客数量最多的国家是美国（18人），其次是马来西亚（8人）和波兰（4人），显示出项目初步的国际传播范围。
 
@@ -237,8 +211,6 @@ A discussion section has been added to every page of the official website.
 Readers can now comment and participate in discussions directly below each article.
 
 ---
-
-**中文版本**
 
 官方网站的每个页面均新增了讨论区。
 
@@ -255,8 +227,6 @@ With the core framework now established, the project will gradually shift from t
 
 ---
 
-**中文版本**
-
 完成了从开放纹理（Open Texture）到第二层级组织（Second Level Organization）的基础框架研究，并将相互嵌合纹理（Interlocking Texture）、组织自由度（Organizational Degree of Freedom）和组织空间（Organizational Space）纳入规范基线 V2.0。
 
 随着核心框架逐步确立，项目将逐渐从记录框架构建历程的“发现系列”（Discovery Series），转向“宇宙晶体随笔”（Universe Crystal Essays）。后者将依托已经建立的宇宙晶体框架，每篇文章集中探讨一个科学哲学问题。
@@ -269,8 +239,6 @@ With the core framework now established, the project will gradually shift from t
 Today, Kimi successfully discovered the publicly available Universe Crystal Project through an independent web search triggered only by the prompt "Please introduce Heng Jiang's Universe Crystal." Unlike other AI systems, which either could not identify the project directly or mainly produced descriptive summaries (e.g., Gemini), Kimi generated the first balanced external review discussing both strengths and limitations. Based on this result, Kimi will be introduced as a regular source of external research feedback, and the project's discoverability and understanding by AI systems will be periodically observed as the public presence of Universe Crystal continues to grow.
 
 ---
-
-**中文版本**
 
 今天，Kimi 通过一次独立的网络搜索，成功发现了公开发布的宇宙晶体项目。触发搜索的提示词仅为“请介绍 Heng Jiang 的宇宙晶体”。与其他未能直接识别该项目、或主要生成描述性摘要的 AI 系统（例如 Gemini）不同，Kimi 给出了第一份兼顾优势与局限性的外部评述。
 
@@ -293,8 +261,6 @@ As a result, the Canonical Baseline has advanced from V2.0 to V2.1.
 
 ---
 
-**中文版本**
-
 宇宙晶体项目取得了一项重要研究进展。
 
 本阶段建立了纹理演化（Texture Evolution）框架，涵盖从开放纹理（Open Texture）到自闭合纹理（Self-Closed Texture），再到相互嵌合纹理（Interlocking Texture）的演化路径。其中，相互嵌合纹理成为描述更高层级组织的关键框架。
@@ -316,8 +282,6 @@ Before beginning that phase, the project will first complete the current stage t
 
 ---
 
-**中文版本**
-
 从纹理到第二层级组织的框架研究取得阶段性成果。本阶段的随笔系列现已完成，相关研究结论也已纳入规范基线 V2.9。
 
 下一阶段研究将聚焦第三层级组织，以及更高层级组织如何形成物理世界的结构。
@@ -337,8 +301,6 @@ The project will also move beyond developing Universe Crystal as a self-containe
 This marks a transition from internal theoretical development to open academic exploration.
 
 ---
-
-**中文版本**
 
 宇宙晶体的研究方向现已发生转变。
 
@@ -366,8 +328,6 @@ The significance is not only that the papers have been published, but that Unive
 The next phase will build on this foundation by connecting the framework more directly with existing work, particularly in philosophy of physics and quantum ontology.
 
 ---
-
-**中文版本**
 
 宇宙晶体研究项目的前两篇论文已被 PhilPapers 接收并收录，出现在作者的 Publications 页面中：
 
@@ -407,8 +367,6 @@ The objective at this stage is not to establish the correctness of the ideas, bu
 
 ---
 
-**中文版本**
-
 截至2026年9月5日，已有三篇论文分别提交至哲学和理论物理领域的同行评审期刊。
 
 1. **哲学——The Emergence of Spatiality from Relational Organization（空间性从关系组织中的涌现）**  
@@ -441,8 +399,6 @@ Unlike the project's research documents and academic papers, My Life Notes is in
 
 ---
 
-**中文版本**
-
 宇宙晶体官方网站新增了“My Life Notes”栏目。
 
 该栏目为有关研究、生活、好奇心以及那些引发意外旅程的问题提供了一个记录个人思考的空间。
@@ -467,8 +423,6 @@ Submission Date: 05 September 2026
 Status: Under editorial assessment
 
 ---
-
-**中文版本**
 
 当前发表阶段共有两篇论文仍处于有效投稿流程中，其他已提交的稿件均已被拒稿。
 
@@ -495,8 +449,6 @@ Signal: The project is moving beyond isolated exposure toward broadening public 
 
 ---
 
-**中文版本**
-
 项目开始呈现出两条并行的传播信号。
 
 Google Search Console 的数据显示，在过去三个月中，项目已在45个国家和地区获得搜索曝光，其中一些国家和地区的曝光量已超过此前仅有1至2次展示的初始阶段：美国66次、俄罗斯15次、印度13次、孟加拉国12次、英国12次、日本7次。这表明项目在公众网络空间中的可见度正逐步向更多地区扩展。
@@ -518,8 +470,6 @@ Focus: Strengthening the research foundation and manuscript architecture, while 
 
 ---
 
-**中文版本**
-
 这一时期，项目的主要工作重心转向研究论文的结构重组与内容强化，尤其关注理论一致性、论证质量以及宇宙晶体研究计划的整体架构。因此，官方网站和面向公众的内容更新频率有所降低。
 
 与此同时，PhilPeople 仍持续记录到来自多个国家和地区的访问，涉及研究者主页及不同论文。这表明，尽管公开发布活动有所减少，项目在学术平台上的可发现性仍在延续。
@@ -540,8 +490,6 @@ The first paper reviewed was The Underlying Nature of Chemical Bonding: Does Pot
 Significance: This correspondence marks a meaningful milestone in the academic dissemination of Universe Crystal. Beyond growing online visibility and paper downloads, the research has begun to attract attention from established scholars in related academic disciplines, creating an opportunity for intellectual exchange across disciplinary boundaries.
 
 ---
-
-**中文版本**
 
 2026年10月8日，收到来自加州大学洛杉矶分校（UCLA）Eric Scerri 教授的邮件。Scerri 教授是国际知名的化学哲学学者、科学史学家，也是学术期刊 *Foundations of Chemistry* 的创刊主编。他在化学基础、元素周期表以及化学与量子力学关系等领域作出了重要学术贡献。
 
@@ -567,8 +515,6 @@ This development suggests a gradual shift in the dissemination of Universe Cryst
 Stage Observation: Earlier research continues to accumulate downloads, while newly released work is already attracting readership. Universe Crystal's academic dissemination is gradually extending from individual papers toward a broader body of interconnected research.
 
 ---
-
-**中文版本**
 
 宇宙晶体的研究论文持续在 PhilPapers 获得下载。最早发布的一篇论文累计下载量已达到48次，标志着项目初期学术传播取得了一个值得记录的进展。
 
