@@ -1,6 +1,6 @@
 [🏠 Home](index.md)
 
-# Ontological Framework
+# [Ontological Framework](#本体论框架)
 
 ## Introduction
 
