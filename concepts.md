@@ -95,7 +95,7 @@ The established nucleon organization exerts **Residual Influence** on subsequent
 
 Residual Influence is not itself a new closure mechanism. Whether inter-nucleon relations acquire a further Interlocking Texture and Collective Closure, thereby constituting another organizational level, remains an open question for further research.
 
-The broader organizational pathway extends toward nuclear structures and atoms. Atoms are the basic units of ordinary matter. Their formation involves the organization of nuclei and electrons and requires further development of the framework's account of physical organization.
+
 
 
 
@@ -131,7 +131,7 @@ The central question is: **Why do certain material organizations become living s
 
 This requires investigating whether living systems possess organizational characteristics that distinguish them ontologically from non-living material structures.
 
-The research will examine how material organization, relational processes, self-maintenance, and higher-level closure may contribute to the emergence and persistence of life. The objective is to identify the organizational conditions under which a distinct mode of existence becomes possible. This research direction remains under development.
+The research will examine how material organization, relational processes, self-maintenance, and higher-level closure may contribute to the emergence and persistence of life. The objective is to identify the organizational conditions under which a distinct mode of existence becomes possible. 
 
 
 
@@ -213,7 +213,7 @@ From these processes, increasingly complex forms of physical organization become
 核子的形成建立了一个新的组织层级。当核子继续参与后续关系时，其已经建立的双层闭合仍然会产生影响。
 已经形成的核子组织会对后续核子之间的关系产生**残留作用（Residual Influence）**。残留作用将重子组织的形成与进一步物质组织得以发展的关系条件联系起来。
 残留作用本身并不是一种新的闭合机制。核子之间的关系是否会进一步形成交织纹理和集体闭合，从而构成另一个组织层级，仍然是有待进一步研究的问题。
-更广泛的组织演化路径将延伸至原子核和原子。原子是普通物质的基本单位。原子的形成涉及原子核与电子的组织，其物理组织机制还需要在这一框架中进一步发展。
+
 ## 5. 从原子到物质多样性
 原子形成之后，更加多样化的物质组织成为可能。原子可以参与不同的关系配置，形成分子、化合物、晶体、液体、气体以及其他物质结构。
 这些组织并非都通过相同的机制形成。它们的形成和持续取决于各个层级所涉及的物理相互作用、约束条件与组织条件。
@@ -226,7 +226,7 @@ From these processes, increasingly complex forms of physical organization become
 将本体论框架进一步扩展至生命，是宇宙晶体未来的重要研究方向。
 其核心问题是：**为什么某些物质组织会形成生命，而绝大多数物质组织不会？**
 这一问题要求研究生命系统是否具有区别于非生命物质结构的本体论组织特征。
-相关研究将探索物质组织、关系过程、自我维持以及更高层级闭合，如何参与生命的形成与持续。研究目标是识别一种独特存在方式得以形成所需要的组织条件。这一研究方向仍在发展之中。
+相关研究将探索物质组织、关系过程、自我维持以及更高层级闭合，如何参与生命的形成与持续。研究目标是识别一种独特存在方式得以形成所需要的组织条件。
 ## 8. 空间、时间与过程的本体论优先性
 在宇宙晶体框架中，空间和时间并不被预设为存在的原初独立基础。
 框架从原初过程组织和关系活动出发，研究空间与时间特征如何与过程和实体的组织及其持续性相关联。
