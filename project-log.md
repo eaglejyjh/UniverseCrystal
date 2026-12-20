@@ -13,7 +13,6 @@ A chronological record of major activities, discoveries, and milestones in the d
 #### Project Log B.C.001 · Original Intuition
 #### 最初的直觉
 
-
 Published the science-philosophy essay **"The Universe Is a Timeless Crystal"** on Zhihu.
 
 Presented the initial Grand View together with the earliest forms of the project's foundational concepts and research principles, including Wholeness, Historical Non-removability, and a framework-oriented perspective. The essay also raised the question of how such a Universe Crystal could be woven.
@@ -24,9 +23,12 @@ Presented the initial Grand View together with the earliest forms of the project
 
 在知乎发布了科学哲学随笔《宇宙是一颗永恒的晶体》（The Universe Is a Timeless Crystal）。
 
-文章提出了项目最初的宏观构想，以及一批基础概念与研究原则的早期形态，包括整体性、历史不可删除性和框架导向的研究视角。文章也提出了一个问题：这样一颗宇宙晶体，究竟应当如何编织？#### Project Log 000 · Foundation Established
-#### 奠定项目基础
+文章提出了项目最初的宏观构想，以及一批基础概念与研究原则的早期形态，包括整体性、历史不可删除性和框架导向的研究视角。文章也提出了一个问题：这样一颗宇宙晶体，究竟应当如何编织？
 
+---
+
+#### Project Log 000 · Foundation Established
+#### 奠定项目基础
 
 Completed the foundational research of the Universe Crystal Project, including the Canonical Baseline, the Research Report, and the core scientific-philosophical framework.
 
@@ -38,9 +40,12 @@ With the foundation established, the project was ready to move beyond internal r
 
 完成了宇宙晶体项目的基础研究工作，包括规范基线（Canonical Baseline）、研究报告以及核心科学哲学框架。
 
-随着基础研究阶段的完成，项目具备了从内部研究走向公开传播的条件。#### Project Log 001 · The First Public Article
-#### 发布第一篇公开文章
+随着基础研究阶段的完成，项目具备了从内部研究走向公开传播的条件。
 
+---
+
+#### Project Log 001 · The First Public Article
+#### 发布第一篇公开文章
 
 The original plan was to publish Universe Crystal on Reddit. After discovering that a newly created Reddit account could not post immediately, I shifted to Medium instead. That unexpected decision led to the publication of the first article, "Why I Started Universe Crystal Project," which became the project's first public introduction.
 
@@ -48,9 +53,12 @@ The original plan was to publish Universe Crystal on Reddit. After discovering t
 
 **中文版本**
 
-最初计划在 Reddit 上发布宇宙晶体项目的介绍。后来发现，新注册的 Reddit 账号无法立即发帖，于是转而选择 Medium。这个意料之外的决定促成了第一篇文章《我为何启动宇宙晶体项目》（Why I Started Universe Crystal Project）的发布，也使其成为项目首次面向公众的介绍。#### Project Log 002 · Building the Official Website
-#### 建设官方网站
+最初计划在 Reddit 上发布宇宙晶体项目的介绍。后来发现，新注册的 Reddit 账号无法立即发帖，于是转而选择 Medium。这个意料之外的决定促成了第一篇文章《我为何启动宇宙晶体项目》（Why I Started Universe Crystal Project）的发布，也使其成为项目首次面向公众的介绍。
 
+---
+
+#### Project Log 002 · Building the Official Website
+#### 建设官方网站
 
 Development of the official website for the Universe Crystal Project began.
 
@@ -66,9 +74,12 @@ During evenings and over the weekend, the initial website structure, navigation,
 
 项目采用 GitHub Pages，并以 Markdown 作为内容发布方式。这一方案轻量且易于维护，能够以较低的维护成本持续更新研究内容。
 
-利用晚间和周末时间，完成了网站的初始结构、导航、出版物页面及核心内容页面，为项目建立公开网络形象奠定了基础。#### Project Log 003 · Official Website Released
-#### 官方网站正式上线
+利用晚间和周末时间，完成了网站的初始结构、导航、出版物页面及核心内容页面，为项目建立公开网络形象奠定了基础。
 
+---
+
+#### Project Log 003 · Official Website Released
+#### 官方网站正式上线
 
 The first public version of the Universe Crystal website was officially released on GitHub Pages.
 
@@ -84,9 +95,12 @@ https://eaglejyjh.github.io/UniverseCrystal/
 
 网站地址：
 
-https://eaglejyjh.github.io/UniverseCrystal/#### Project Log 004 · Brand Search Visibility Improved
-#### 品牌搜索可见度提升
+https://eaglejyjh.github.io/UniverseCrystal/
 
+---
+
+#### Project Log 004 · Brand Search Visibility Improved
+#### 品牌搜索可见度提升
 
 The official website frequently appeared as the first Google search result for the query **"Universe Crystal"**, indicating significant progress in search visibility following the website launch and content publication.
 
@@ -94,9 +108,12 @@ The official website frequently appeared as the first Google search result for t
 
 **中文版本**
 
-在 Google 搜索中，官方网站频繁出现在“Universe Crystal”这一搜索词的首位。这表明，随着网站上线及内容发布，项目的搜索可见度取得了显著进展。#### Project Log 005 · Migrating to the Official Domain
-#### 迁移至正式域名
+在 Google 搜索中，官方网站频繁出现在“Universe Crystal”这一搜索词的首位。这表明，随着网站上线及内容发布，项目的搜索可见度取得了显著进展。
 
+---
+
+#### Project Log 005 · Migrating to the Official Domain
+#### 迁移至正式域名
 
 The project moved from the original GitHub Pages address to its permanent home at:
 
@@ -116,9 +133,12 @@ https://universecrystal.org
 
 项目采用 Cloudflare 管理 DNS、HTTPS 和域名路由，并通过从原 GitHub Pages 网站设置永久重定向，确保迁移后原有访问入口仍然有效。
 
-这标志着项目在互联网上建立了长期稳定的正式身份。#### Project Log 006 · Google Analytics Integrated
-#### 集成 Google Analytics
+这标志着项目在互联网上建立了长期稳定的正式身份。
 
+---
+
+#### Project Log 006 · Google Analytics Integrated
+#### 集成 Google Analytics
 
 Google Analytics 4 was integrated into the official website, enabling long-term analysis of visitors, traffic sources, and user engagement.
 
@@ -126,9 +146,12 @@ Google Analytics 4 was integrated into the official website, enabling long-term 
 
 **中文版本**
 
-官方网站集成了 Google Analytics 4，以便长期分析网站访客、流量来源和用户参与情况。#### Project Log 007 · Google Search Console Linked
-#### 接入 Google Search Console
+官方网站集成了 Google Analytics 4，以便长期分析网站访客、流量来源和用户参与情况。
 
+---
+
+#### Project Log 007 · Google Search Console Linked
+#### 接入 Google Search Console
 
 The official website was successfully linked with Google Search Console, allowing search performance and indexing to be monitored from a unified platform.
 
@@ -136,9 +159,12 @@ The official website was successfully linked with Google Search Console, allowin
 
 **中文版本**
 
-官方网站成功接入 Google Search Console，使网站能够通过统一平台监测搜索表现和页面收录情况。#### Project Log 008 · Google Search Still Pending
-#### Google 搜索收录仍在进行中
+官方网站成功接入 Google Search Console，使网站能够通过统一平台监测搜索表现和页面收录情况。
 
+---
+
+#### Project Log 008 · Google Search Still Pending
+#### Google 搜索收录仍在进行中
 
 The official website was not yet returned by Google Search for the query **"Universe Crystal"** after the domain migration.
 
@@ -150,9 +176,12 @@ Search indexing and domain transition remained in progress.
 
 域名迁移后，通过“Universe Crystal”这一搜索词，Google 搜索尚未显示官方网站。
 
-网站搜索收录与域名迁移后的过渡工作仍在进行中。#### Project Log 009 · Investigating an Unusual Traffic Pattern
-#### 调查异常流量模式
+网站搜索收录与域名迁移后的过渡工作仍在进行中。
 
+---
+
+#### Project Log 009 · Investigating an Unusual Traffic Pattern
+#### 调查异常流量模式
 
 While reviewing GitHub repository statistics, an unexpected pattern was observed:
 
@@ -170,9 +199,12 @@ The significant gap raised questions about how users were finding the repository
 - 独立克隆者（Unique Cloners）：**208**
 - 独立访客（Unique Visitors）：**11**
 
-两项数据之间的显著差距引发了对用户如何发现项目仓库的疑问，也成为进一步改善项目网站、搜索引擎优化（SEO）和数据分析工作的起点。#### Project Log 010 · Official Website Appears as #1 Result for "Universe Crystal"
-#### 官方网站在“Universe Crystal”搜索中登顶
+两项数据之间的显著差距引发了对用户如何发现项目仓库的疑问，也成为进一步改善项目网站、搜索引擎优化（SEO）和数据分析工作的起点。
 
+---
+
+#### Project Log 010 · Official Website Appears as #1 Result for "Universe Crystal"
+#### 官方网站在“Universe Crystal”搜索中登顶
 
 The official website (**universecrystal.org**) reached the top position in Google search results for the brand keyword **"Universe Crystal"** on some devices, marking an important milestone in the project's online presence. Rankings are continuing to stabilize across devices and regions.
 
@@ -180,9 +212,12 @@ The official website (**universecrystal.org**) reached the top position in Googl
 
 **中文版本**
 
-在部分设备上，官方网站（**universecrystal.org**）已在 Google 搜索关键词“Universe Crystal”时达到首位，成为项目线上传播历程中的一个重要节点。目前，不同设备和地区的搜索排名仍在逐步稳定。#### Project Log 011 · July 2026 Global Visitors
-#### 2026年7月全球访客情况
+在部分设备上，官方网站（**universecrystal.org**）已在 Google 搜索关键词“Universe Crystal”时达到首位，成为项目线上传播历程中的一个重要节点。目前，不同设备和地区的搜索排名仍在逐步稳定。
 
+---
+
+#### Project Log 011 · July 2026 Global Visitors
+#### 2026年7月全球访客情况
 
 By the end of July, the website had attracted 39 active users during its first two weeks online. The largest audience came from the United States (18), followed by Malaysia (8) and Poland (4), indicating the project's initial international visibility.
 
@@ -190,9 +225,12 @@ By the end of July, the website had attracted 39 active users during its first t
 
 **中文版本**
 
-截至7月底，官方网站在上线后的前两周吸引了39名活跃用户。访客数量最多的国家是美国（18人），其次是马来西亚（8人）和波兰（4人），显示出项目初步的国际传播范围。#### Project Log 012 · Discussion Feature Added
-#### 新增讨论功能
+截至7月底，官方网站在上线后的前两周吸引了39名活跃用户。访客数量最多的国家是美国（18人），其次是马来西亚（8人）和波兰（4人），显示出项目初步的国际传播范围。
 
+---
+
+#### Project Log 012 · Discussion Feature Added
+#### 新增讨论功能
 
 A discussion section has been added to every page of the official website.
 
@@ -204,9 +242,12 @@ Readers can now comment and participate in discussions directly below each artic
 
 官方网站的每个页面均新增了讨论区。
 
-读者现在可以直接在每篇文章下方发表评论并参与讨论。#### Project Log 013 · From Discovery to Essays
-#### 从探索系列转向随笔系列
+读者现在可以直接在每篇文章下方发表评论并参与讨论。
 
+---
+
+#### Project Log 013 · From Discovery to Essays
+#### 从探索系列转向随笔系列
 
 Completed the foundational framework from Open Texture to Second Level Organization, incorporating Interlocking Texture, Organizational Degree of Freedom, and Organizational Space into Canonical Baseline V2.0.
 
@@ -218,9 +259,12 @@ With the core framework now established, the project will gradually shift from t
 
 完成了从开放纹理（Open Texture）到第二层级组织（Second Level Organization）的基础框架研究，并将相互嵌合纹理（Interlocking Texture）、组织自由度（Organizational Degree of Freedom）和组织空间（Organizational Space）纳入规范基线 V2.0。
 
-随着核心框架逐步确立，项目将逐渐从记录框架构建历程的“发现系列”（Discovery Series），转向“宇宙晶体随笔”（Universe Crystal Essays）。后者将依托已经建立的宇宙晶体框架，每篇文章集中探讨一个科学哲学问题。#### Project Log 014 · First Independent AI Review
-#### 首次获得独立 AI 评述
+随着核心框架逐步确立，项目将逐渐从记录框架构建历程的“发现系列”（Discovery Series），转向“宇宙晶体随笔”（Universe Crystal Essays）。后者将依托已经建立的宇宙晶体框架，每篇文章集中探讨一个科学哲学问题。
 
+---
+
+#### Project Log 014 · First Independent AI Review
+#### 首次获得独立 AI 评述
 
 Today, Kimi successfully discovered the publicly available Universe Crystal Project through an independent web search triggered only by the prompt "Please introduce Heng Jiang's Universe Crystal." Unlike other AI systems, which either could not identify the project directly or mainly produced descriptive summaries (e.g., Gemini), Kimi generated the first balanced external review discussing both strengths and limitations. Based on this result, Kimi will be introduced as a regular source of external research feedback, and the project's discoverability and understanding by AI systems will be periodically observed as the public presence of Universe Crystal continues to grow.
 
@@ -230,9 +274,12 @@ Today, Kimi successfully discovered the publicly available Universe Crystal Proj
 
 今天，Kimi 通过一次独立的网络搜索，成功发现了公开发布的宇宙晶体项目。触发搜索的提示词仅为“请介绍 Heng Jiang 的宇宙晶体”。与其他未能直接识别该项目、或主要生成描述性摘要的 AI 系统（例如 Gemini）不同，Kimi 给出了第一份兼顾优势与局限性的外部评述。
 
-基于这一结果，项目将把 Kimi 纳入常规外部研究反馈来源，并定期观察随着宇宙晶体公开影响力的增长，AI 系统对项目的发现能力和理解情况如何变化。#### Project Log 015 · Texture Evolution and the Emergence of Intrinsic Organizational Properties
-#### 纹理演化与内在组织属性的涌现
+基于这一结果，项目将把 Kimi 纳入常规外部研究反馈来源，并定期观察随着宇宙晶体公开影响力的增长，AI 系统对项目的发现能力和理解情况如何变化。
 
+---
+
+#### Project Log 015 · Texture Evolution and the Emergence of Intrinsic Organizational Properties
+#### 纹理演化与内在组织属性的涌现
 
 The Universe Crystal Project has achieved a major research breakthrough.
 
@@ -254,9 +301,12 @@ As a result, the Canonical Baseline has advanced from V2.0 to V2.1.
 
 项目还开始通过组织自由度（Organizational Degrees of Freedom）及相关概念，建立一个统一的组织框架，以理解电荷、自旋和色荷等内在属性。
 
-这些进展共同推动了宇宙晶体理论框架的构建，使其发展进入新的阶段。因此，规范基线从 V2.0 更新至 V2.1。#### Project Log 016 · From Texture to Second-Level Organization
-#### 从纹理走向第二层级组织
+这些进展共同推动了宇宙晶体理论框架的构建，使其发展进入新的阶段。因此，规范基线从 V2.0 更新至 V2.1。
 
+---
+
+#### Project Log 016 · From Texture to Second-Level Organization
+#### 从纹理走向第二层级组织
 
 The framework research from Texture to Second-Level Organization has reached a milestone. The Essay series for this stage is now complete, and its research conclusions have been incorporated into Canonical Baseline V2.9.
 
@@ -272,9 +322,12 @@ Before beginning that phase, the project will first complete the current stage t
 
 下一阶段研究将聚焦第三层级组织，以及更高层级组织如何形成物理世界的结构。
 
-在启动这一阶段之前，项目将先通过“发现系列”梳理并呈现当前研究阶段的主要发现，以完成本阶段的总结。#### Project Log 017 · From Internal Development to Academic Engagement
-#### 从内部理论发展走向学术交流
+在启动这一阶段之前，项目将先通过“发现系列”梳理并呈现当前研究阶段的主要发现，以完成本阶段的总结。
 
+---
+
+#### Project Log 017 · From Internal Development to Academic Engagement
+#### 从内部理论发展走向学术交流
 
 The research direction of Universe Crystal has now shifted.
 The planned research on Third-Level Organization will not be pursued further for the time being.
@@ -293,9 +346,12 @@ This marks a transition from internal theoretical development to open academic e
 
 项目也将逐步超越将宇宙晶体发展为一个自成体系的理论系统这一阶段，更多地与现有科学和哲学研究展开交流。
 
-这标志着项目从内部理论构建转向开放式学术探索。#### Project Log 018 · First Publications on PhilPapers
-#### 首次发表于 PhilPapers
+这标志着项目从内部理论构建转向开放式学术探索。
 
+---
+
+#### Project Log 018 · First Publications on PhilPapers
+#### 首次发表于 PhilPapers
 
 The first two papers of the Universe Crystal research project have now been accepted and indexed by PhilPapers, appearing in the author's Publications:
 
@@ -323,9 +379,12 @@ The next phase will build on this foundation by connecting the framework more di
 
 其意义不仅在于论文得到收录，更在于宇宙晶体开始通过公开的学术记录，与既有哲学研究建立联系。
 
-下一阶段将在此基础上，进一步加强理论框架与现有研究的联系，尤其是物理学哲学和量子本体论领域的相关工作。#### Project Log 019 · Three Journal Submissions
-#### 向三本学术期刊投稿
+下一阶段将在此基础上，进一步加强理论框架与现有研究的联系，尤其是物理学哲学和量子本体论领域的相关工作。
 
+---
+
+#### Project Log 019 · Three Journal Submissions
+#### 向三本学术期刊投稿
 
 As of September 5, 2026, three papers have been submitted to peer-reviewed journals across philosophy and theoretical physics.
 
@@ -367,9 +426,12 @@ The objective at this stage is not to establish the correctness of the ideas, bu
 
 检验一位没有接受过相关学科正规训练的独立研究者所提出的原创哲学与理论物理思想，是否能够通过期刊编辑初审并进入外部同行评审。
 
-现阶段的目标并非证明这些思想正确，而是获得专业学术评价，判断其是否具备进入同行评审所需的连贯性、相关性和实质性。#### Project Log 020 · My Life Notes Added
-#### 新增 My Life Notes 栏目
+现阶段的目标并非证明这些思想正确，而是获得专业学术评价，判断其是否具备进入同行评审所需的连贯性、相关性和实质性。
 
+---
+
+#### Project Log 020 · My Life Notes Added
+#### 新增 My Life Notes 栏目
 
 Added a new My Life Notes section to the Universe Crystal website.
 
@@ -385,9 +447,12 @@ Unlike the project's research documents and academic papers, My Life Notes is in
 
 该栏目为有关研究、生活、好奇心以及那些引发意外旅程的问题提供了一个记录个人思考的空间。
 
-与项目的研究文档和学术论文不同，My Life Notes 旨在记录研究旅程中更个人化的一面，以及研究背后的思考。#### Project Log 021 · Publication Status
-#### 论文投稿状态
+与项目的研究文档和学术论文不同，My Life Notes 旨在记录研究旅程中更个人化的一面，以及研究背后的思考。
 
+---
+
+#### Project Log 021 · Publication Status
+#### 论文投稿状态
 
 The current publication phase has resulted in two active submissions, while the other submitted manuscripts have been rejected.
 
@@ -415,9 +480,12 @@ Status: Under editorial assessment
 2. **Closure and Reading: A Natural-Philosophical Interpretation of Quantum Phenomena**  
    期刊：*Studies in History and Philosophy of Science*  
    投稿日期：2026年9月5日  
-   状态：编辑评估中#### Project Log 022 · Early Global Dissemination: Public + Academic
-#### 早期全球传播：公众传播与学术传播并行
+   状态：编辑评估中
 
+---
+
+#### Project Log 022 · Early Global Dissemination: Public + Academic
+#### 早期全球传播：公众传播与学术传播并行
 
 The project is beginning to show two parallel dissemination signals. Google Search Console records search exposure across 45 countries/regions over the past 3 months, with several countries already moving beyond the earlier 1–2 impression stage: US 66, Russia 15, India 13, Bangladesh 12, UK 12, Japan 7. This suggests that public/web visibility is gradually expanding geographically.
 
@@ -435,9 +503,12 @@ Google Search Console 的数据显示，在过去三个月中，项目已在45�
 
 与此同时，PhilPeople 显示，9月23日至28日期间持续出现来自学术平台的访问，涉及普林斯顿、圣克拉拉、达拉斯和纽瓦克等多个地点。访问触及研究者主页及多篇论文，包括 The Emergence of Spatiality、Closure 和 Re-Propagation。
 
-**传播信号：** 项目正从零散曝光逐步走向更广泛的公众可见度，并开始呈现持续的学术传播迹象；两个渠道均已显示出跨地域的访问活动。#### Project Log 023 · EA Period of Research Consolidation and Manuscript Restructuring
-#### 研究整合与论文结构重组阶段
+**传播信号：** 项目正从零散曝光逐步走向更广泛的公众可见度，并开始呈现持续的学术传播迹象；两个渠道均已显示出跨地域的访问活动。
 
+---
+
+#### Project Log 023 · EA Period of Research Consolidation and Manuscript Restructuring
+#### 研究整合与论文结构重组阶段
 
 During this period, the primary focus shifted toward restructuring and strengthening the research manuscripts, with particular attention to theoretical consistency, argumentation, and the overall architecture of the Universe Crystal research program. As a result, updates to the official website and public-facing content became less frequent.
 
@@ -453,9 +524,12 @@ Focus: Strengthening the research foundation and manuscript architecture, while 
 
 与此同时，PhilPeople 仍持续记录到来自多个国家和地区的访问，涉及研究者主页及不同论文。这表明，尽管公开发布活动有所减少，项目在学术平台上的可发现性仍在延续。
 
-**阶段重点：** 强化研究基础与论文整体架构，同时允许公众传播以相对缓慢的节奏继续推进。#### Project Log 024 · Academic Correspondence with Professor Eric Scerri
-#### 与 Eric Scerri 教授的学术交流
+**阶段重点：** 强化研究基础与论文整体架构，同时允许公众传播以相对缓慢的节奏继续推进。
 
+---
+
+#### Project Log 024 · Academic Correspondence with Professor Eric Scerri
+#### 与 Eric Scerri 教授的学术交流
 
 On 8 October 2026, received an email from Professor Eric Scerri of the University of California, Los Angeles (UCLA), an internationally recognized scholar in the philosophy of chemistry, historian of science, and founding editor of the academic journal Foundations of Chemistry. His work has made significant contributions to the foundations of chemistry, the periodic table, and the relationship between chemistry and quantum mechanics.
 
@@ -475,9 +549,12 @@ Significance: This correspondence marks a meaningful milestone in the academic d
 
 首先阅读的论文是 *The Underlying Nature of Chemical Bonding: Does Potential or Kinetic Energy Predominate in the Covalent Bond?*（《化学键的内在本质：共价键中势能还是动能占主导地位？》）。该论文为宇宙晶体项目从更广泛的哲学视角探索物理组织与存在基础提供了有价值的参考。
 
-**意义：** 此次学术通信是宇宙晶体学术传播历程中的一个重要里程碑。除了网站曝光度的提升和研究论文下载量的增长，项目研究也开始受到相关学术领域知名学者的关注，并由此创造了跨学科思想交流的机会。#### Project Log 025 · Academic Dissemination on PhilPapers: From Early Accumulation to New Research Releases
-#### PhilPapers 学术传播：从早期积累到新研究发布
+**意义：** 此次学术通信是宇宙晶体学术传播历程中的一个重要里程碑。除了网站曝光度的提升和研究论文下载量的增长，项目研究也开始受到相关学术领域知名学者的关注，并由此创造了跨学科思想交流的机会。
 
+---
+
+#### Project Log 025 · Academic Dissemination on PhilPapers: From Early Accumulation to New Research Releases
+#### PhilPapers 学术传播：从早期积累到新研究发布
 
 Universe Crystal's research papers continue to receive downloads on PhilPapers. The earliest paper has now accumulated 48 downloads, marking a meaningful stage in the project's initial academic dissemination.
 
