@@ -45,6 +45,9 @@ Follow the official Universe Crystal Discovery Series, which documents the proje
 Explore the Universe Crystal Essays, which apply the established framework to fundamental scientific and philosophical questions.
 The Essays test and extend the explanatory power of the Universe Crystal Framework through applications to fundamental scientific and philosophical questions.
 
+宇宙晶体随笔（Universe Crystal Essays）将已建立的理论框架应用于基础性的科学与哲学问题。
+通过对这些问题的具体探索，随笔系列旨在检验并拓展宇宙晶体框架的解释能力。
+
 ---
 ### [Publications & Downloads](releases.md)
 
