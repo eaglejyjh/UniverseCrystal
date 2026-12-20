@@ -24,23 +24,23 @@ Explore the Grand View that guides the project and explains why the evolving uni
 ---
 ### [Ontological Framework｜本体论框架](concepts.md)
 
-The Universe Crystal Ontological Framework develops a process-relational understanding of existence and the evolving universe.
+The Universe Crystal Ontological Framework develops a unified process-relational account of how existence emerges and how entities and material organizations form and evolve.
 
-It explores how entities emerge from primordial relational processes, how organizational closure establishes and maintains identity, and how higher-level organizations arise through the continued propagation and interlocking of already closed entities.
+It explains three connected levels: the emergence of the simplest entity organization, the formation of atoms through higher-level relational organization, and the development of material diversity through different forms of atomic and electronic organization.
 
-Extending from the emergence of the simplest entity organization to physical structures, material diversity, life, and complex forms of existence, the framework seeks to identify the fundamental organizational principles underlying the universe.
+Across these levels, five principles provide the framework's common foundation: process precedes entity; relational processes give rise to organization; closure establishes organization; established organizations become the basis for further evolution; and organizational change must be distinguished from the formation of new organization.
 
-**Explore the ontological foundations of Universe Crystal and the principles through which existence becomes organized.**
+**Explore the three explanatory levels and the unified ontological principles of Universe Crystal.**
 
 ---
 
-宇宙晶体本体论框架致力于从过程与关系的角度理解存在，以及不断演化的宇宙整体。
+宇宙晶体本体论框架通过统一的过程—关系解释，探索存在如何涌现，以及实体与物质组织如何形成和演化。
 
-框架探索实体如何从原初关系过程中涌现，组织闭合如何建立并维持实体身份，以及更高层级组织如何通过已闭合实体的持续传播与相互交织而形成。
+框架包含三个相互联系的解释层次：最简单实体组织的涌现、通过更高层级关系组织形成原子，以及通过原子和电子组织的不同形式产生物质多样性。
 
-从最简单实体组织的涌现，到物理结构、物质多样性、生命及复杂存在形式，宇宙晶体试图揭示支撑宇宙演化的基本组织原理。
+贯穿这三个层次的是五项共同的本体论原则：过程先于实体；关系过程产生组织；闭合建立组织；已形成的组织成为进一步演化的基础；组织变化必须与新组织的形成相区分。
 
-**探索宇宙晶体的本体论基础，以及存在得以组织和演化的基本原理。**
+**探索宇宙晶体的三个解释层次及其统一本体论原则。**
 
 ---
 ### [Universe Crystal Research Methodology](methodology.md)
