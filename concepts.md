@@ -33,7 +33,7 @@ Relational Propagation undergoes differentiation, allowing distinct types of rel
 
 Self-Closure establishes an **Organizational Center** through self-recursive organization. This center is not a pre-existing core; it emerges through the closure process and provides an internal organizational reference.
 
-The resulting Simplest Entity Organization possesses a finite internal organization and an identifiable organizational identity. Its internal organization is relational rather than spatially articulated. Consequently, it can appear point-like in external physical measurement without being devoid of internal organization.
+The Simplest Entity Organization contains no proper parts that are themselves entities. In external relations and measurement, it is therefore encountered as a single organizational whole rather than as an assembly of independently identifiable constituent entities, and manifests as point-like. This point-like manifestation describes its external spatial presentation; it is not a claim that the entity has no intrinsic organization or that its relational propagation lacks spatial organization.
 
 Once established, the organization maintains its identity through continuing self-recursive closure. Changes in its internal organization do not necessarily alter its externally identifiable identity, provided that its self-closure remains operative.
 
@@ -191,7 +191,7 @@ From these processes, increasingly complex forms of physical organization become
 **开放纹理 → 关系传播 → 分化 → 自我闭合 → 最简单实体组织**
 关系传播发生分化，使不同类型的关系过程得以形成。一定数量的同类型关系传播可以作为一个集体整体，通过自我闭合形成组织。
 自我闭合通过自我递归组织建立**组织中心（Organizational Center）**。组织中心并非预先存在的核心，而是在闭合过程中涌现，为组织提供内在参照。
-由此形成的最简单实体组织具有有限的内部组织和可识别的组织身份。其内部组织是关系性的，而不是由空间上彼此分离的内部部分构成。因此，它在外部物理测量中可以呈现点状特征，但这并不意味着它没有内部组织。
+最简单实体组织不包含本身也是实体的 proper parts。因此，在外部关系与测量中，它被识别为一个单一的组织整体，而不是由多个可独立识别的组成实体构成的集合，并呈现为点状实体。这里的点状呈现描述的是它在外部关系与测量中的空间表现；这并不意味着该实体没有内在组织，也不意味着其关系传播不具有自身的空间组织。
 一旦形成，实体组织便通过持续运行的自我递归闭合维持自身身份。只要自我闭合持续运作，其内部组织的变化并不必然改变外部可识别的实体身份。
 ## 3. 再传播、交织纹理与双层闭合
 一个核心本体论问题是：已经闭合的点状实体组织，如何在不重新打开或破坏原有闭合的情况下，形成更高一级组织？
