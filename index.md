@@ -51,11 +51,15 @@ The Essays test and extend the explanatory power of the Universe Crystal Framewo
 Download the official publications of the Universe Crystal Project, including the Canonical Baseline, Foundation Research Report, Official Glossary, Official Terminology, and other versioned releases.
 
 ---
-### [Project Log](project-log.md)
+### [Project Log 项目日志](project-log.md)
 
 Follow the development of the Universe Crystal Project through its major milestones.
 
 The Project Log records the evolution of the project itself, including website development, infrastructure, publications, community building, and other significant milestones. It serves as a chronological record of how the project has grown over time.
+
+追踪宇宙晶体（Universe Crystal）项目的发展历程与重要里程碑。
+
+项目日志记录项目本身的演进过程，涵盖网站建设、基础设施搭建、学术发表、社区建设以及其他重要进展。通过按时间顺序记录这些重要节点，呈现宇宙晶体项目如何一步步发展、成长与演进。
 
 ---
 ### [Copyright & License](copyright.md)
