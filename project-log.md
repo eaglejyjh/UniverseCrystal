@@ -10,6 +10,8 @@ A chronological record of major activities, discoveries, and milestones in the d
 
 ### 27 June 2026
 
+### 27 June 2026
+
 #### Project Log B.C.001 · Original Intuition ｜ 最初的直觉
 
 Published the science-philosophy essay **"The Universe Is a Timeless Crystal"** on Zhihu.
@@ -23,6 +25,8 @@ Presented the initial Grand View together with the earliest forms of the project
 文章提出了项目最初的宏观构想，以及一批基础概念与研究原则的早期形态，包括整体性、历史不可删除性和框架导向的研究视角。文章也提出了一个问题：这样一颗宇宙晶体，究竟应当如何编织？
 
 ---
+
+### 28 June - July 16, 2026
 
 #### Project Log 000 · Foundation Established ｜ 奠定项目基础
 
@@ -38,6 +42,8 @@ With the foundation established, the project was ready to move beyond internal r
 
 ---
 
+### July 16, 2026
+
 #### Project Log 001 · The First Public Article ｜ 发布第一篇公开文章
 
 The original plan was to publish Universe Crystal on Reddit. After discovering that a newly created Reddit account could not post immediately, I shifted to Medium instead. That unexpected decision led to the publication of the first article, "Why I Started Universe Crystal Project," which became the project's first public introduction.
@@ -47,6 +53,8 @@ The original plan was to publish Universe Crystal on Reddit. After discovering t
 最初计划在 Reddit 上发布宇宙晶体项目的介绍。后来发现，新注册的 Reddit 账号无法立即发帖，于是转而选择 Medium。这个意料之外的决定促成了第一篇文章《我为何启动宇宙晶体项目》（Why I Started Universe Crystal Project）的发布，也使其成为项目首次面向公众的介绍。
 
 ---
+
+### July 20–26, 2026
 
 #### Project Log 002 · Building the Official Website ｜ 建设官方网站
 
@@ -65,6 +73,8 @@ During evenings and over the weekend, the initial website structure, navigation,
 利用晚间和周末时间，完成了网站的初始结构、导航、出版物页面及核心内容页面，为项目建立公开网络形象奠定了基础。
 
 ---
+
+### July 27, 2026
 
 #### Project Log 003 · Official Website Released ｜ 官方网站正式上线
 
@@ -94,6 +104,8 @@ The official website frequently appeared as the first Google search result for t
 
 ---
 
+### July 28, 2026
+
 #### Project Log 005 · Migrating to the Official Domain ｜ 迁移至正式域名
 
 The project moved from the original GitHub Pages address to its permanent home at:
@@ -115,6 +127,8 @@ https://universecrystal.org
 这标志着项目在互联网上建立了长期稳定的正式身份。
 
 ---
+
+### July 29, 2026
 
 #### Project Log 006 · Google Analytics Integrated ｜ 集成 Google Analytics
 
@@ -170,6 +184,8 @@ The significant gap raised questions about how users were finding the repository
 
 ---
 
+### July 30, 2026
+
 #### Project Log 010 · Official Website Appears as #1 Result for "Universe Crystal" ｜ 官方网站在“Universe Crystal”搜索中登顶
 
 The official website (**universecrystal.org**) reached the top position in Google search results for the brand keyword **"Universe Crystal"** on some devices, marking an important milestone in the project's online presence. Rankings are continuing to stabilize across devices and regions.
@@ -179,6 +195,8 @@ The official website (**universecrystal.org**) reached the top position in Googl
 在部分设备上，官方网站（**universecrystal.org**）已在 Google 搜索关键词“Universe Crystal”时达到首位，成为项目线上传播历程中的一个重要节点。目前，不同设备和地区的搜索排名仍在逐步稳定。
 
 ---
+
+### Aug. 1, 2026
 
 #### Project Log 011 · July 2026 Global Visitors ｜ 2026年7月全球访客情况
 
@@ -218,6 +236,8 @@ With the core framework now established, the project will gradually shift from t
 
 ---
 
+### Aug. 4, 2026
+
 #### Project Log 014 · First Independent AI Review ｜ 首次获得独立 AI 评述
 
 Today, Kimi successfully discovered the publicly available Universe Crystal Project through an independent web search triggered only by the prompt "Please introduce Heng Jiang's Universe Crystal." Unlike other AI systems, which either could not identify the project directly or mainly produced descriptive summaries (e.g., Gemini), Kimi generated the first balanced external review discussing both strengths and limitations. Based on this result, Kimi will be introduced as a regular source of external research feedback, and the project's discoverability and understanding by AI systems will be periodically observed as the public presence of Universe Crystal continues to grow.
@@ -229,6 +249,8 @@ Today, Kimi successfully discovered the publicly available Universe Crystal Proj
 基于这一结果，项目将把 Kimi 纳入常规外部研究反馈来源，并定期观察随着宇宙晶体公开影响力的增长，AI 系统对项目的发现能力和理解情况如何变化。
 
 ---
+
+### Aug. 8, 2026
 
 #### Project Log 015 · Texture Evolution and the Emergence of Intrinsic Organizational Properties ｜ 纹理演化与内在组织属性的涌现
 
@@ -254,6 +276,8 @@ As a result, the Canonical Baseline has advanced from V2.0 to V2.1.
 
 ---
 
+### Aug. 16, 2026
+
 #### Project Log 016 · From Texture to Second-Level Organization ｜ 从纹理走向第二层级组织
 
 The framework research from Texture to Second-Level Organization has reached a milestone. The Essay series for this stage is now complete, and its research conclusions have been incorporated into Canonical Baseline V2.9.
@@ -271,6 +295,8 @@ Before beginning that phase, the project will first complete the current stage t
 在启动这一阶段之前，项目将先通过“发现系列”梳理并呈现当前研究阶段的主要发现，以完成本阶段的总结。
 
 ---
+
+### Aug. 30, 2026
 
 #### Project Log 017 · From Internal Development to Academic Engagement ｜ 从内部理论发展走向学术交流
 
@@ -292,6 +318,8 @@ This marks a transition from internal theoretical development to open academic e
 这标志着项目从内部理论构建转向开放式学术探索。
 
 ---
+
+### Sep. 02, 2026
 
 #### Project Log 018 · First Publications on PhilPapers ｜ 首次发表于 PhilPapers
 
@@ -322,6 +350,8 @@ The next phase will build on this foundation by connecting the framework more di
 下一阶段将在此基础上，进一步加强理论框架与现有研究的联系，尤其是物理学哲学和量子本体论领域的相关工作。
 
 ---
+
+### Sep. 05, 2026
 
 #### Project Log 019 · Three Journal Submissions ｜ 向三本学术期刊投稿
 
@@ -385,6 +415,8 @@ Unlike the project's research documents and academic papers, My Life Notes is in
 
 ---
 
+### Sep. 14, 2026
+
 #### Project Log 021 · Publication Status ｜ 论文投稿状态
 
 The current publication phase has resulted in two active submissions, while the other submitted manuscripts have been rejected.
@@ -415,6 +447,8 @@ Status: Under editorial assessment
 
 ---
 
+### Oct. 01, 2026
+
 #### Project Log 022 · Early Global Dissemination: Public + Academic ｜ 早期全球传播：公众传播与学术传播并行
 
 The project is beginning to show two parallel dissemination signals. Google Search Console records search exposure across 45 countries/regions over the past 3 months, with several countries already moving beyond the earlier 1–2 impression stage: US 66, Russia 15, India 13, Bangladesh 12, UK 12, Japan 7. This suggests that public/web visibility is gradually expanding geographically.
@@ -435,6 +469,8 @@ Google Search Console 的数据显示，在过去三个月中，项目已在45�
 
 ---
 
+### Nov. 21, 2026
+
 #### Project Log 023 · EA Period of Research Consolidation and Manuscript Restructuring ｜ 研究整合与论文结构重组阶段
 
 During this period, the primary focus shifted toward restructuring and strengthening the research manuscripts, with particular attention to theoretical consistency, argumentation, and the overall architecture of the Universe Crystal research program. As a result, updates to the official website and public-facing content became less frequent.
@@ -452,6 +488,8 @@ Focus: Strengthening the research foundation and manuscript architecture, while 
 **阶段重点：** 强化研究基础与论文整体架构，同时允许公众传播以相对缓慢的节奏继续推进。
 
 ---
+
+### Dec. 16, 2026
 
 #### Project Log 024 · Academic Correspondence with Professor Eric Scerri ｜ 与 Eric Scerri 教授的学术交流
 
@@ -500,6 +538,8 @@ Stage Observation: Earlier research continues to accumulate downloads, while new
 **阶段观察：** 早期研究成果仍在持续积累下载量，而新发布的研究也已开始吸引读者。宇宙晶体的学术传播正逐渐从单篇论文的传播，延伸至一个相互关联的研究成果体系。
 
 ---
+
+### Dec. 20, 2026
 
 #### Project Log 026 · Chinese-Language Expansion of Essays and Discovery Series ｜ Essays 与 Discovery 栏目中文内容建设
 
