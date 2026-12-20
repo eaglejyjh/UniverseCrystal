@@ -498,3 +498,21 @@ Stage Observation: Earlier research continues to accumulate downloads, while new
 这一发展显示出宇宙晶体传播方式正在逐步变化：从早期单篇论文的下载积累，扩展到多项研究成果的持续可见。最新论文在发布初期便获得下载，也为观察其后续传播情况提供了新的参考点。
 
 **阶段观察：** 早期研究成果仍在持续积累下载量，而新发布的研究也已开始吸引读者。宇宙晶体的学术传播正逐渐从单篇论文的传播，延伸至一个相互关联的研究成果体系。
+
+---
+
+#### Project Log 026 · Chinese-Language Expansion of Essays and Discovery Series ｜ Essays 与 Discovery 栏目中文内容建设
+
+On 20 December 2026, completed the Chinese-language content expansion for the **Essays** and **Discovery Series** sections of the Universe Crystal website.
+
+The work makes the project's essays and the twelve-part Discovery Series accessible to Chinese-speaking readers, while retaining the English research content as the original reference. The Chinese Discovery articles reuse the existing illustrations, avoiding duplicate image assets, and the series index now provides access to both language pathways.
+
+This is an important step in broadening the public communication of Universe Crystal beyond its primarily English-language presence. By making the project's ideas, research journey, and conceptual development available in Chinese, the website is better positioned to reach Chinese-language communities, invite discussion, and build a wider readership across different linguistic environments.
+
+---
+
+2026年12月20日，完成了宇宙晶体官方网站 **Essays（随笔）** 与 **Discovery Series（探索系列）** 栏目的中文内容建设。
+
+本次工作使中文读者能够阅读项目随笔以及由十二篇文章构成的探索系列，同时保留英文研究内容作为原始参考。Discovery 系列的中文文章复用现有英文文章的插图资源，避免重复存储图片；系列目录也已提供相应的中英文内容访问入口。
+
+这是宇宙晶体从以英文传播为主，进一步拓展中文网络传播的重要一步。通过中文呈现项目的思想、研究历程与概念发展，官方网站能够更好地触达中文读者群体，促进交流与讨论，并在不同语言环境中逐步建立更广泛的读者基础。
