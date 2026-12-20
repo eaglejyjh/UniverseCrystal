@@ -2,13 +2,19 @@
 title: Universe Crystal
 ---
 
-### [What Is Universe Crystal?](about.md)
+### [What Is Universe Crystal? 什么是宇宙晶体？](about.md)
 
 Universe Crystal is a long-term original research project dedicated to exploring the evolving universe as a whole through A Grand View.
 
 Rather than studying individual phenomena in isolation, the project seeks to develop a unified conceptual framework for understanding existence, organization, identity, and the fundamental principles underlying the universe.
 
 This website serves as the central hub for the project's concepts, publications, and ongoing research. As the research progresses, its concepts and publications will continue to be refined and expanded through ongoing research, discussion, and exploration.
+
+宇宙晶体（Universe Crystal）是一项长期原创研究项目，致力于通过一种宏大的整体视角（A Grand View），探索不断演化的宇宙整体。
+
+该项目并不孤立地研究单个现象，而是致力于建立一个统一的概念框架，以理解存在、组织、身份，以及支撑宇宙运行的基本原理。
+
+本网站是该项目的核心平台，集中呈现其核心概念、研究成果和持续开展的研究工作。随着研究的不断深入，项目中的概念与出版成果也将通过持续的研究、讨论和探索不断完善与拓展。
 
 ---
 ### [Universe Crystal Grand View](grandview.md)
