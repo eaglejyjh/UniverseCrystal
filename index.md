@@ -22,9 +22,25 @@ This website serves as the central hub for the project's concepts, publications,
 Explore the Grand View that guides the project and explains why the evolving universe should be understood as an integrated whole.
 
 ---
-### [Universe Crystal Core Concepts](concepts.md)
+### [Ontological Framework｜本体论框架](concepts.md)
 
-Explore the conceptual framework of Universe Crystal, including Open Texture, Organization, Stable Closure, Identity, and other foundational concepts.
+The Universe Crystal Ontological Framework develops a process-relational understanding of existence and the evolving universe.
+
+It explores how entities emerge from primordial relational processes, how organizational closure establishes and maintains identity, and how higher-level organizations arise through the continued propagation and interlocking of already closed entities.
+
+Extending from the emergence of the simplest entity organization to physical structures, material diversity, life, and complex forms of existence, the framework seeks to identify the fundamental organizational principles underlying the universe.
+
+**Explore the ontological foundations of Universe Crystal and the principles through which existence becomes organized.**
+
+---
+
+宇宙晶体本体论框架致力于从过程与关系的角度理解存在，以及不断演化的宇宙整体。
+
+框架探索实体如何从原初关系过程中涌现，组织闭合如何建立并维持实体身份，以及更高层级组织如何通过已闭合实体的持续传播与相互交织而形成。
+
+从最简单实体组织的涌现，到物理结构、物质多样性、生命及复杂存在形式，宇宙晶体试图揭示支撑宇宙演化的基本组织原理。
+
+**探索宇宙晶体的本体论基础，以及存在得以组织和演化的基本原理。**
 
 ---
 ### [Universe Crystal Research Methodology](methodology.md)
