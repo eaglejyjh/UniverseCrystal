@@ -1,3 +1,8 @@
+---
+title: "Universe Crystal Discovery Series | Exploring the Evolution of Ideas"
+description: "Follow the Universe Crystal Discovery Series, a collection of articles documenting the project's intellectual journey, from its initial questions and foundational concepts to the development of its broader philosophical framework."
+---
+
 [🏠 Home](index.md)
 
 # Universe Crystal Discovery Series
