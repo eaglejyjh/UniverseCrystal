@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "The Standard Model of Elementary Particles Through Universe Crystal | Discovery Series"
+description: "Explore how the Universe Crystal framework approaches the Standard Model of elementary particles and considers the possibility of describing particle phenomena through relational processes and organization."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
