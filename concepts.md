@@ -1,3 +1,8 @@
+---
+title: "Universe Crystal Ontological Framework | Process-Relational Ontology"
+description: "Explore the Universe Crystal Ontological Framework, a unified process-relational account of how existence emerges, how the simplest entity and atoms form, and how increasingly diverse material organizations evolve across three connected explanatory levels."
+---
+
 [🏠 Home](index.md)
 
 # Ontological Framework｜[本体论框架](#本体论框架)
