@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "Understanding Open Texture | Universe Crystal Discovery Series"
+description: "An introduction to Open Texture, a foundational concept in Universe Crystal, and its role in describing the primordial process organization underlying the emergence of existence."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
