@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "What Is Spin in Universe Crystal? | Discovery Series"
+description: "Explore the meaning of spin through the Universe Crystal framework and its attempt to interpret fundamental particle properties from the perspective of relational organization."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
