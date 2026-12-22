@@ -603,3 +603,13 @@ Replaced the manually maintained static sitemap with an automated sitemap genera
 ---
 
 将此前人工维护的静态网站地图改造为基于 Jekyll Sitemap 插件（`jekyll-sitemap`）的自动生成机制。现在，每次网站构建时都会自动生成 Sitemap，并随 GitHub Pages 一同部署。今后新增网站内容无需再手动修改网站地图，提升了网站的可维护性，也确保 Sitemap 能够随研究内容的持续增长而同步更新。
+
+### Dec. 23, 2026
+
+#### Project Log 029 · ChatGPT-Assisted Website Maintenance ｜ ChatGPT 辅助的网站维护
+
+Recent website updates, including the Chinese-language expansion of the Essays and Discovery sections, website-wide SEO optimization, and automated sitemap generation, were completed through ChatGPT's GitHub plugin integration. By connecting ChatGPT directly to the GitHub repository, content and configuration updates could be reviewed, applied, and committed efficiently without manually editing files through the GitHub interface. This has significantly improved the efficiency of website development and maintenance, establishing a more streamlined workflow for the continued evolution of the Universe Crystal website.
+
+---
+
+近期官方网站的多项更新，包括 Essays 与 Discovery 栏目的中文内容建设、全站 SEO 优化以及网站地图自动生成机制，均通过 ChatGPT 的 GitHub 插件集成完成。通过将 ChatGPT 直接连接至 GitHub 仓库，可以高效地完成内容与配置文件的检查、修改和提交，无需再通过 GitHub 界面手动编辑文件。这一方式显著提升了网站开发与维护效率，也为宇宙晶体官方网站的持续建设建立了更加高效的工作流程。
