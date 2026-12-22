@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "The Emergence of Space from Relation and Organization | Universe Crystal Discovery Series"
+description: "Explore how space may emerge from relations and organization rather than being assumed as a primordial concept, through the process-relational perspective of Universe Crystal."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
