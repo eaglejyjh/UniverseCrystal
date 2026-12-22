@@ -559,3 +559,38 @@ This is an important step in broadening the public communication of Universe Cry
 本次工作使中文读者能够阅读项目随笔以及由十二篇文章构成的探索系列，同时保留英文研究内容作为原始参考。Discovery 系列的中文文章复用现有英文文章的插图资源，避免重复存储图片；系列目录也已提供相应的中英文内容访问入口。
 
 这是宇宙晶体从以英文传播为主，进一步拓展中文网络传播的重要一步。通过中文呈现项目的思想、研究历程与概念发展，官方网站能够更好地触达中文读者群体，促进交流与讨论，并在不同语言环境中逐步建立更广泛的读者基础。
+
+---
+
+### Dec. 22, 2026
+
+#### Project Log 027 · Website-Wide SEO Metadata Optimization ｜ 全站 SEO 元数据优化
+
+A review of the Universe Crystal website identified a website-wide SEO configuration issue: individual pages were inheriting the same default SEO title and meta description instead of having metadata that reflected their specific content.
+
+This issue was considered a possible factor limiting the discoverability of individual research topics through search engines. The current Google Search Console query data showed that the website's most popular search queries were still dominated by **"Universe Crystal"** and its variations, with limited visibility from searches related to specific research topics.
+
+To address this issue, page-level SEO metadata was introduced across the website:
+
+- Added dedicated SEO titles and meta descriptions to the main website pages.
+- Added unique English and Chinese SEO titles and descriptions to all 12 Discovery Series articles.
+- Added unique English and Chinese SEO titles and descriptions to all 13 Universe Crystal Essays.
+- Preserved the original article content, images, structure, and navigation, updating only the YAML Front Matter used for SEO metadata.
+
+This establishes a more content-specific SEO foundation, with the aim of improving the discoverability of individual research topics beyond brand-related searches.
+
+---
+
+在对宇宙晶体官网进行 SEO 检查时，发现一项全站配置问题：此前各个页面均继承网站默认的 SEO Title 和 Meta Description，没有根据各自的实际内容设置独立的页面标题与描述。
+
+这一问题可能限制了具体研究主题通过搜索引擎获得独立曝光的能力。从目前 Google Search Console 的热门查询数据来看，官网搜索查询仍主要集中在 **“Universe Crystal”及其相关变体**，来自具体研究主题的搜索查询尚不突出。
+
+针对这一问题，开展了全站页面级 SEO 元数据优化：
+
+- 为主要官网页面添加独立的 SEO Title 和 Meta Description。
+- 为 Discovery Series 全部 12 篇文章的英文版和中文版分别设置专属 SEO 标题与描述。
+- 为 Universe Crystal Essays 全部 13 篇文章的英文版和中文版分别设置专属 SEO 标题与描述。
+- 保留原有文章正文、图片、结构和导航，仅修改用于 SEO 元数据配置的 YAML Front Matter。
+
+此次优化旨在建立更加准确、细分的页面级 SEO 基础，使宇宙晶体的具体研究主题有机会突破品牌名称相关查询的局限，获得更多独立的搜索曝光。
+
