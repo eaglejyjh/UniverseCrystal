@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "How Electron Re-Propagation Forms the Atom"
+description: "Explore how an atomic nucleus reorganizes electron propagation within a new nucleus–electron relational context, transforming open propagation into discrete, closed cloud-propagation modes and forming the atom."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
