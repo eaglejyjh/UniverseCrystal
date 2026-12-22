@@ -1,3 +1,8 @@
+---
+title: "Universe Crystal Publications | Research Papers and Official Documents"
+description: "Access official Universe Crystal publications, including the Canonical Baseline, Foundation Research Report, Official Glossary, Official Terminology, and academic preprints."
+---
+
 [🏠 Home](index.md)
 
 # Universe Crystal Publications
