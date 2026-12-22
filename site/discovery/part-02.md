@@ -1,6 +1,8 @@
 ---
-title: Universe Crystal
+title: "Why Study the Evolving Universe as a Whole? | Universe Crystal Discovery Series"
+description: "Explore why the evolving universe should be studied as an integrated whole, and how a broader perspective can help connect individual phenomena within a unified understanding of existence."
 ---
+
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
 
