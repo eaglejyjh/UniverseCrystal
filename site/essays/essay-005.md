@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "How Does Space Emerge in Universe Crystal?"
+description: "Explore the emergence of spatiality in Universe Crystal, from relational propagation and collective closure to organizational topology, including the formation of internal, boundary, and external distinctions."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
