@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "How Residual Closure in Interlocking Texture Forms the Atomic Nucleus"
+description: "Explore how the closure of color-phase relations in Second-Level Weaving forms nucleons, and how residual closure between already organized nucleons may provide a basis for the emergence of the atomic nucleus."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
