@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "Why Does Self-Closed Propagation Become Existence? | Universe Crystal Discovery Series"
+description: "Explore the relationship between propagation, self-closure, and the emergence of existence, examining how a stable organizational identity can arise from relational processes."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
