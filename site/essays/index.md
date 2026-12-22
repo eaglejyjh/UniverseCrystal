@@ -1,6 +1,6 @@
 [🏠 Home](../../index.md)
 
-# Universe Crystal Essays
+# Universe Crystal Essays | [宇宙晶体随笔](#chinese-version)
 
 The **Universe Crystal Essays** explore how the Universe Crystal Framework can be applied to fundamental scientific and philosophical questions, testing and extending its explanatory power.
 
@@ -34,7 +34,7 @@ The **Universe Crystal Essays** explore how the Universe Crystal Framework can b
 
 ---
 
-# 宇宙晶体随笔
+# 宇宙晶体随笔 {#chinese-version}
 
 **宇宙晶体随笔**探索如何将宇宙晶体理论框架应用于基础性的科学与哲学问题，并通过具体问题的研究检验和拓展这一框架的解释能力。
 
