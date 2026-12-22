@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "Another Perspective on the Diversity of Matter: How Electrons Propagate and Organize"
+description: "Explore how electronic organization contributes to the diversity of matter, from quantized cloud propagation within individual atoms to multi-center clouds, collective sea propagation, and the emergence of different material states."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
