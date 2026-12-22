@@ -5,9 +5,8 @@ description: "Follow the Universe Crystal Discovery Series, a collection of arti
 
 [🏠 Home](index.md)
 
-# Universe Crystal Discovery Series
+# Universe Crystal Discovery Series / [宇宙晶体探索系列](#chinese-version)
 
-[宇宙晶体探索系列记录宇宙晶体项目背后的思想探索历程，呈现各个问题如何逐步演化为连贯的哲学视角。点击此处阅读中文版。](#chinese-version)
 
 The **Universe Crystal Discovery Series** documents the conceptual journey behind the Universe Crystal Project.
 
