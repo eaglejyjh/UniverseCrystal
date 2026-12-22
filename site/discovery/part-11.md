@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "How Do Three Quarks Weave a Proton or Neutron? | Universe Crystal Discovery Series"
+description: "Explore how three quarks may form a proton or neutron through the organizational perspective of Universe Crystal, focusing on the emergence of structured relations and color closure."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
