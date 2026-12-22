@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "How Does Organizational Weaving Give Rise to Electric Charge? | Universe Crystal Discovery Series"
+description: "Explore electric charge from the perspective of Universe Crystal, examining how organizational weaving and relational structures may provide a conceptual account of its emergence."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
