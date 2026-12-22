@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "How Does Universe Crystal Organize Electric Charge?"
+description: "Explore how Universe Crystal interprets electric charge through organizational weaving, relating charge magnitude to phase completion, charge sign to winding direction, and attraction and repulsion to interactions between charged organizations."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
