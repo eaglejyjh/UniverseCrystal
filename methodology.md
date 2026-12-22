@@ -1,3 +1,8 @@
+---
+title: "Universe Crystal Research Methodology | Open and Iterative Research"
+description: "Discover the open and iterative research methodology of the Universe Crystal Project, including topic-driven exploration, continuous conceptual refinement, transparent publication, and the development of a unified philosophical framework."
+---
+
 [🏠 Home](index.md)
 
 # Universe Crystal Research Methodology
