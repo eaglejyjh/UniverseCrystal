@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "Searching for the Language of Universe Crystal | Discovery Series"
+description: "Explore the search for a conceptual language capable of describing the evolving universe as a whole and expressing its underlying relations, organization, and patterns of emergence."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
