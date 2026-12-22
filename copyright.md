@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "Universe Crystal Copyright and License | Attribution and Usage Terms"
+description: "Review the copyright, Creative Commons licensing terms, attribution requirements, citation guidelines, and permitted use of original Universe Crystal research materials."
 ---
 
 [🏠 Home](index.md)
