@@ -594,3 +594,12 @@ This establishes a more content-specific SEO foundation, with the aim of improvi
 
 此次优化旨在建立更加准确、细分的页面级 SEO 基础，使宇宙晶体的具体研究主题有机会突破品牌名称相关查询的局限，获得更多独立的搜索曝光。
 
+### Dec. 22, 2026
+
+#### Project Log 028 · Automated Sitemap Generation ｜ 网站地图自动生成机制优化
+
+Replaced the manually maintained static sitemap with an automated sitemap generation mechanism using the Jekyll Sitemap plugin (`jekyll-sitemap`). The sitemap is now generated automatically during each website build and included in the GitHub Pages deployment. This eliminates the need for manual sitemap updates whenever new content is published, improving website maintainability and ensuring that the sitemap evolves alongside the growing research content.
+
+---
+
+将此前人工维护的静态网站地图改造为基于 Jekyll Sitemap 插件（`jekyll-sitemap`）的自动生成机制。现在，每次网站构建时都会自动生成 Sitemap，并随 GitHub Pages 一同部署。今后新增网站内容无需再手动修改网站地图，提升了网站的可维护性，也确保 Sitemap 能够随研究内容的持续增长而同步更新。
