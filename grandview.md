@@ -1,3 +1,8 @@
+---
+title: "The Grand View of Universe Crystal | A Unified View of the Evolving Universe"
+description: "Explore the Universe Crystal Grand View: a theoretical framework describing the evolving universe as an integrated whole through organization, relational interactions, stable closure, and the emergence of increasingly complex structures."
+---
+
 [🏠 Home](index.md)
 
 # Universe Crystal Grand View
@@ -79,5 +84,3 @@ Within the Universe Crystal framework, identity is understood as an emergent pro
 When an organization reaches **Stable Closure**, it acquires sufficient internal consistency to maintain its identity throughout ongoing evolution.
 
 Identity therefore emerges from organizational stability rather than existing independently of organization.
-
----
