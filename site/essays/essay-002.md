@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "Where Does Color Charge Live in Universe Crystal?"
+description: "Explore how Universe Crystal locates color charge in a second layer of weaving, distinct from ordinary spatial organization, and examines the internal organizational degrees of freedom and color interactions involved in composite particle formation."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
