@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "How Does an Open Texture Begin Weaving? | Universe Crystal Discovery Series"
+description: "Explore how the weaving process begins within Open Texture and how relational activity provides the basis for the emergence of increasingly organized structures in Universe Crystal."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
