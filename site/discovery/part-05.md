@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "How Can the Universe Crystal Be Woven? | Universe Crystal Discovery Series"
+description: "Explore how the Universe Crystal can be understood through the weaving of relations and processes, and how interactions contribute to the formation of an evolving organizational whole."
 ---
 
 [🏠 Home](../../index.md) | [← Discovery Series](../../series.md)
