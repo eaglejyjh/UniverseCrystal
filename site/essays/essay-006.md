@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "What Is Mass in Universe Crystal?"
+description: "Explore mass as a possible physical manifestation of organizational magnitude in Universe Crystal, distinguishing the amount and density of organized relational propagation from properties such as charge, spin, and color."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
