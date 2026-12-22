@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "The Prequel | A Grand View of the Universe as a Timeless Crystal"
+description: "An early science-philosophy essay published before the Universe Crystal Project was formally established. It presents a Grand View thought experiment in which the universe is understood as a timeless whole woven from relations across its entire history."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
