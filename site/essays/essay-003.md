@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "Color Charge as a Relational Phase of Second-Level Weaving"
+description: "This essay develops the proposal that color charge is a relational phase arising when First-Level Organizations participate in Second-Level Weaving, distinguishing color from organizational properties formed at the first level."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
