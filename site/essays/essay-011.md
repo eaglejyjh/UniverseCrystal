@@ -1,5 +1,6 @@
 ---
-title: Universe Crystal
+title: "Why Does a Particle Behave Like a Wave? | A Process Philosophy Perspective"
+description: "Explore wave–particle duality through the Universe Crystal process-relational framework, examining how continuous relational closure, interference, measurement coupling, and localization may explain the wave-like behavior of particles."
 ---
 
 [🏠 Home](../../index.md) | [← Universe Crystal Essays](index.md)
