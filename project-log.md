@@ -1,3 +1,8 @@
+---
+title: "Universe Crystal Project Log | Research and Development History"
+description: "Follow the development of the Universe Crystal Project through a chronological record of research milestones, theoretical discoveries, publications, website development, and public dissemination."
+---
+
 [🏠 Home](index.md)
 
 # Universe Crystal Project Logs
